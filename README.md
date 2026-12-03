@@ -1,10 +1,14 @@
 # Shreya Tripathi — Professional Software Developer Portfolio
 
-A production-ready, interactive personal developer portfolio website designed for **Shreya Tripathi**, built with Next.js 14 (App Router), React 18, TypeScript, Tailwind CSS, Framer Motion, and Lucide React.
+An interactive personal developer portfolio website designed for **Shreya Tripathi**, built with Next.js 14 (App Router), React 18, TypeScript, Tailwind CSS, Framer Motion, and Lucide React.
 
 Designed specifically for applying to **Software Developer Internships**, **Java Developer Positions**, **Backend Developer Roles**, and **Full-Stack Software Engineering Opportunities**.
 
 ---
+
+## Live Portfolio
+
+[Visit Shreya's portfolio](https://shreya-tripathi.vercel.app)
 
 ## 🌟 Candidate Overview
 
@@ -30,7 +34,7 @@ Designed specifically for applying to **Software Developer Internships**, **Java
 - **Styling:** Tailwind CSS with modern Dark Navy & Violet/Purple gradient palette
 - **Icons:** Lucide React
 - **Theming:** next-themes (Dark & Light theme support with dark-by-default)
-- **Deployment:** Vercel / GitHub Pages ready
+- **Deployment:** Vercel (recommended; Next.js server features are not a direct GitHub Pages deployment target)
 
 ---
 
@@ -148,8 +152,8 @@ Designed specifically for applying to **Software Developer Internships**, **Java
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/Shreya051104/portfolio.git
-   cd portfolio
+   git clone https://github.com/Shreya051104/shreya-developer-portfolio.git
+   cd shreya-developer-portfolio
    ```
 
 2. **Install dependencies:**
@@ -189,7 +193,7 @@ Designed specifically for applying to **Software Developer Internships**, **Java
    git push -u origin main
    ```
 2. Navigate to [https://vercel.com](https://vercel.com) and log in with your GitHub account.
-3. Click **"New Project"** and select your `portfolio` repository.
+3. Click **"New Project"** and select your `shreya-developer-portfolio` repository.
 4. Leave the Framework Preset as **Next.js**.
 5. Click **"Deploy"**. Vercel will automatically build and assign a global, secure `.vercel.app` URL with automatic SSL certificate and edge CDN caching.
 
