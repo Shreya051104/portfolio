@@ -189,7 +189,7 @@ Designed specifically for applying to **Software Developer Internships**, **Java
    git add .
    git commit -m "Initial commit: Shreya Tripathi Software Developer Portfolio"
    git branch -M main
-   git remote add origin https://github.com/Shreya051104/portfolio.git
+   git remote add origin https://github.com/Shreya051104/shreya-developer-portfolio.git
    git push -u origin main
    ```
 2. Navigate to [https://vercel.com](https://vercel.com) and log in with your GitHub account.
